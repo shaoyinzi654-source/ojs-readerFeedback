@@ -1,0 +1,83 @@
+# Generated locale file for the readerFeedback plugin.
+# Copyright (c) 2026 Bugles (shaoyinzi654-source)
+# Distributed under the GNU GPL v3. For full terms see the file LICENSE.
+msgid ""
+msgstr ""
+"Project-Id-Version: readerFeedback 1.0.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "plugins.generic.readerFeedback.displayName"
+msgstr "Reader Feedback / Correction Reports"
+
+msgid "plugins.generic.readerFeedback.description"
+msgstr "Lets readers report typos and problems on article pages; editors manage reports in a back-office list."
+
+msgid "plugins.generic.readerFeedback.manager.settings.description"
+msgstr "<p>Configure reader feedback. Reports appear at /reader-feedback/admin for editors.</p>"
+
+msgid "plugins.generic.readerFeedback.manager.settings.require_login"
+msgstr "Only logged-in users may submit feedback"
+
+msgid "plugins.generic.readerFeedback.manager.settings.max_length"
+msgstr "Maximum message length"
+
+msgid "plugins.generic.readerFeedback.manager.settings.button_label"
+msgstr "Button label (empty = default)"
+
+msgid "plugins.generic.readerFeedback.ui.button"
+msgstr "Report a problem"
+
+msgid "plugins.generic.readerFeedback.ui.formTitle"
+msgstr "Report a problem on this page"
+
+msgid "plugins.generic.readerFeedback.ui.name"
+msgstr "Your name (optional)"
+
+msgid "plugins.generic.readerFeedback.ui.email"
+msgstr "Your email (optional)"
+
+msgid "plugins.generic.readerFeedback.ui.message"
+msgstr "What did you notice?"
+
+msgid "plugins.generic.readerFeedback.ui.submit"
+msgstr "Send report"
+
+msgid "plugins.generic.readerFeedback.ui.thanks"
+msgstr "Thank you! Your report has been received."
+
+msgid "plugins.generic.readerFeedback.ui.back"
+msgstr "Back to journal"
+
+msgid "plugins.generic.readerFeedback.ui.adminTitle"
+msgstr "Reader feedback inbox"
+
+msgid "plugins.generic.readerFeedback.ui.article"
+msgstr "Article"
+
+msgid "plugins.generic.readerFeedback.ui.when"
+msgstr "Received"
+
+msgid "plugins.generic.readerFeedback.ui.who"
+msgstr "From"
+
+msgid "plugins.generic.readerFeedback.ui.message"
+msgstr "Message"
+
+msgid "plugins.generic.readerFeedback.ui.markHandled"
+msgstr "Mark handled"
+
+msgid "plugins.generic.readerFeedback.ui.delete"
+msgstr "Delete"
+
+msgid "plugins.generic.readerFeedback.ui.handled"
+msgstr "Handled"
+
+msgid "plugins.generic.readerFeedback.ui.pending"
+msgstr "Pending"
+
+msgid "plugins.generic.readerFeedback.ui.none"
+msgstr "No feedback yet."

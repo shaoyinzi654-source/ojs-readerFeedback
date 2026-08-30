@@ -1,0 +1,19 @@
+/* ojs-plugin-suite: readerFeedback */
+.otk-fb-btn {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 6px 14px; margin: 8px 8px 0 0; font-size: 13px;
+    border: 1px solid #c8ccd1; border-radius: 16px; background: #fff; color: #555; cursor: pointer;
+}
+.otk-fb-btn:hover { background: #f2f5f7; }
+.otk-fb-panel {
+    display: none; margin: 10px 0; padding: 14px; background: #f7f9fa;
+    border: 1px solid #e0e3e7; border-radius: 8px;
+}
+.otk-fb-panel.otk-fb-open { display: block; }
+.otk-fb-panel input, .otk-fb-panel textarea {
+    width: 100%; margin: 4px 0 10px; padding: 8px; font-size: 13px;
+    border: 1px solid #d3d7db; border-radius: 6px; box-sizing: border-box;
+}
+.otk-fb-panel textarea { min-height: 90px; }
+.otk-fb-panel button.primary { background: #14508c; color: #fff; border: 0; border-radius: 4px; padding: 8px 20px; cursor: pointer; }
+.otk-fb-status { margin-top: 8px; font-size: 13px; color: #2e7d32; }
