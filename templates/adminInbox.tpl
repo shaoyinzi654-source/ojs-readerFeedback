@@ -4,16 +4,16 @@
 	<meta charset="utf-8">
 	<title>{translate key="plugins.generic.readerFeedback.ui.adminTitle"}</title>
 	<style>
-		body {{ font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; background: #f4f6f8; margin: 0; padding: 40px 20px; }}
-		.card {{ max-width: 900px; margin: 0 auto; background: #fff; border-radius: 8px; padding: 28px 32px; box-shadow: 0 2px 12px rgba(0,0,0,.08); }}
-		h1 {{ font-size: 20px; margin-top: 0; }}
-		table {{ width: 100%; border-collapse: collapse; }}
-		th, td {{ text-align: left; padding: 8px 10px; border-bottom: 1px solid #eef0f2; font-size: 13px; vertical-align: top; }}
-		th {{ color: #666; }}
-		.badge {{ display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 11px; }}
-		.pending {{ background: #fff3cd; color: #8a6d3b; }}
-		.handled {{ background: #d8ead8; color: #2e7d32; }}
-		a {{ color: #14508c; }}
+		body { font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; background: #f4f6f8; margin: 0; padding: 40px 20px; }
+		.card { max-width: 900px; margin: 0 auto; background: #fff; border-radius: 8px; padding: 28px 32px; box-shadow: 0 2px 12px rgba(0,0,0,.08); }
+		h1 { font-size: 20px; margin-top: 0; }
+		table { width: 100%; border-collapse: collapse; }
+		th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #eef0f2; font-size: 13px; vertical-align: top; }
+		th { color: #666; }
+		.badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 11px; }
+		.pending { background: #fff3cd; color: #8a6d3b; }
+		.handled { background: #d8ead8; color: #2e7d32; }
+		a { color: #14508c; }
 	</style>
 </head>
 <body>
